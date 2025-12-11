@@ -1,0 +1,16 @@
+#!/usr/bin/env php
+<?php
+
+require_once __DIR__ . '/src/AiClient.php';
+require_once __DIR__ . '/src/Voice.php';
+require_once __DIR__ . '/src/Train.php';
+require_once __DIR__ . '/src/Renderer.php';
+require_once __DIR__ . '/src/Announcer.php';
+require_once __DIR__ . '/src/Driver.php';
+require_once __DIR__ . '/src/LiveMode.php';
+require_once __DIR__ . '/src/App.php';
+
+use AiSl\App;
+
+$app = new App();
+$app->run();
